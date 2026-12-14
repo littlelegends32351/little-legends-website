@@ -5,7 +5,7 @@ function doPost(e) {
   var friendName = p['friend-name'] || '';
   var friendEmail = p['email'] || '';
 
-  var myEmail = Session.getEffectiveUser().getEmail();
+  var myEmail = 'leadership@littlelegendsloft.com'; // Iris Dec 14, 2026: notifications + replies straight to leadership, not legends32351 Gmail
 
   // 1. Notification to Iris
   var notifySubject = 'New Legend Referral: ' + referrerName;
