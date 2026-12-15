@@ -30,6 +30,7 @@
     <a href="why-choose-us.html">Why Choose Us</a>
     <a href="join-our-legend-family.html">Join Our Legend Family</a>
     <a href="parent-hub.html">Parent Hub</a>
+    <a href="legend-shop.html">Legend Shop</a>
     <a href="connect-with-the-loft.html" class="active">Connect With The Loft</a>
   </nav>
 </header>
@@ -38,7 +39,7 @@
   <h1 class="rainbow-title">Connect With The Loft</h1>
   <p class="tagline">Have questions? We&rsquo;d love to hear from you!</p>
   <div class="hero-art">
-    <figure style="margin:0"><img src="https://legendschildcare.com/images/kash-walking.jpg" alt="Kash the lion cub walking"><figcaption style="text-align:center;font-size:0.9rem;opacity:0.85;margin-top:8px">Kash the lion cub walking</figcaption></figure>
+    <img src="https://legendschildcare.com/images/kash-walking.jpg" alt="Kash the lion cub walking">
   </div>
 </section>
 
@@ -47,7 +48,11 @@
     <div class="form-card">
       <h2 class="section-title" style="margin-bottom:10px">Send Us a <span class="accent-pink">Message</span></h2>
       <p style="text-align:center;margin-bottom:6px">Families are part of the story we&rsquo;re building every day. Send us a message and a member of our team will reach out as soon as possible.</p>
-      <form id="connect-form" method="POST">
+      <form action="https://formsubmit.co/connect@littlelegendsloft.com" method="POST">
+        <input type="hidden" name="_subject" value="New Contact Form Submission - Little Legends">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://legendschildcare.com/pages/thank-you-contact.html">
         <label for="topic">What is this about?</label>
         <select id="topic" name="Topic" required style="width:100%;padding:13px 16px;border:2px solid #E2E8F0;border-radius:12px;font-size:1rem;font-family:inherit;background:#fff;color:#1a2b57">
           <option value="" disabled selected>Choose one...</option>
@@ -75,27 +80,11 @@
           <button type="submit" class="btn blue" style="border:none;cursor:pointer">Submit</button>
         </div>
       </form>
-  <script>
-  document.getElementById('connect-form').addEventListener('submit', function(ev) {
-    ev.preventDefault();
-    var form = ev.target;
-    fetch('https://script.google.com/macros/s/AKfycbynnAZHO2SMp5F7J198NntNxojXo1fcOdMRyyFjD9LgnVyggVGWAakHIdoHiXW3ykJZ/exec', {
-      method: 'POST',
-      mode: 'no-cors',
-      body: new FormData(form)
-    }).then(function() {
-      window.location.href = 'thank-you-contact.html';
-    }).catch(function() {
-      window.location.href = 'thank-you-contact.html';
-    });
-  });
-  </script>
-
     </div>
     <div>
       <div class="card blue" style="text-align:left">
         <h2 class="section-title" style="text-align:left">Visit the <span class="accent-blue">Loft</span></h2>
-        <figure style="margin:0"><img src="https://legendschildcare.com/images/front-desk-welcome.jpg" alt="A family being welcomed at the Little Legends Learning Loft front desk" style="width:100%;border-radius:16px;margin-bottom:16px;box-shadow:var(--shadow)"><figcaption style="text-align:center;font-size:0.9rem;opacity:0.85;margin-top:8px">A family being welcomed at the Little Legends Learning Loft front desk</figcaption></figure>
+        <img src="https://legendschildcare.com/images/front-desk-welcome.jpg" alt="A family being welcomed at the Little Legends Learning Loft front desk" style="width:100%;border-radius:16px;margin-bottom:16px;box-shadow:var(--shadow)">
         <p style="font-size:1.15rem;margin-bottom:10px">803 E Jefferson St, Quincy, FL 32351</p>
         <p style="font-size:1.15rem;margin-bottom:10px"><a href="tel:+18506274061" style="color:var(--blue-dark);font-weight:700">850-627-4061</a></p>
         <p style="font-size:1.15rem;margin-bottom:10px"><a href="mailto:connect@littlelegendsloft.com" style="color:var(--blue-dark);font-weight:700">connect@littlelegendsloft.com</a></p>
@@ -148,6 +137,5 @@
   </div>
 </footer>
 
-<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
