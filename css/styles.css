@@ -405,3 +405,8 @@ h1, h2, h3, .section-title, .btn {
 .nav-pills a[href$="legend-shop.html"].active{background:#FFD23F!important;color:#1A2B57!important;outline:3px solid #E93A8E}
 .nav-pills a[href$="the-heart-of-the-loft.html"]{background:#2FA84F!important;color:#fff!important;box-shadow:0 3px 0 #1E7A34}
 .nav-pills a[href$="the-heart-of-the-loft.html"].active{outline:3px solid #1A2B57}
+.nav-pills a[href$="the-heart-of-the-loft.html"]{background:#E93A8E!important;color:#fff!important;box-shadow:0 3px 0 #B91C6B}
+.nav-pills a[href$="legend-shop.html"]{background:#2FA84F!important;color:#fff!important;box-shadow:0 3px 0 #1E7A34}
+.nav-pills a[href$="join-our-legend-family.html"]{background:#FFD23F!important;color:#1A2B57!important;box-shadow:0 3px 0 #D9A400}
+.nav-pills a[href$="legend-shop.html"].active{background:#2FA84F!important;color:#fff!important;outline:3px solid #E93A8E}
+.nav-pills a[href$="join-our-legend-family.html"].active{background:#FFD23F!important;color:#1A2B57!important;outline:3px solid #E93A8E}
