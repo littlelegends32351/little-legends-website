@@ -47,7 +47,7 @@
     <div class="form-card">
       <h2 class="section-title" style="margin-bottom:10px">Send Us a <span class="accent-pink">Message</span></h2>
       <p style="text-align:center;margin-bottom:6px">Families are part of the story we&rsquo;re building every day. Send us a message and a member of our team will reach out as soon as possible.</p>
-      <form action="https://script.google.com/macros/s/AKfycbynnAZHO2SMp5F7J198NntNxojXo1fcOdMRyyFjD9LgnVyggVGWAakHIdoHiXW3ykJZ/exec" method="POST">
+      <form id="connect-form" method="POST">
         <label for="topic">What is this about?</label>
         <select id="topic" name="Topic" required style="width:100%;padding:13px 16px;border:2px solid #E2E8F0;border-radius:12px;font-size:1rem;font-family:inherit;background:#fff;color:#1a2b57">
           <option value="" disabled selected>Choose one...</option>
@@ -75,6 +75,22 @@
           <button type="submit" class="btn blue" style="border:none;cursor:pointer">Submit</button>
         </div>
       </form>
+  <script>
+  document.getElementById('connect-form').addEventListener('submit', function(ev) {
+    ev.preventDefault();
+    var form = ev.target;
+    fetch('https://script.google.com/macros/s/AKfycbynnAZHO2SMp5F7J198NntNxojXo1fcOdMRyyFjD9LgnVyggVGWAakHIdoHiXW3ykJZ/exec', {
+      method: 'POST',
+      mode: 'no-cors',
+      body: new FormData(form)
+    }).then(function() {
+      window.location.href = 'thank-you-contact.html';
+    }).catch(function() {
+      window.location.href = 'thank-you-contact.html';
+    });
+  });
+  </script>
+
     </div>
     <div>
       <div class="card blue" style="text-align:left">
