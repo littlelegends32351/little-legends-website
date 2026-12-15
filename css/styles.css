@@ -397,3 +397,7 @@ h1, h2, h3, .section-title, .btn {
   .nav-toggle:checked ~ .nav-pills { display: flex; }
   .nav-toggle:checked ~ .nav-toggle-label { background: var(--pink-dark); }
 }
+
+/* Priority navigation */
+.nav-pills a[href$="join-our-legend-family.html"]{background:#E93A8E!important;color:#fff!important;box-shadow:0 3px 0 #B91C6B}
+.nav-pills a[href$="legend-shop.html"]{background:#FFD23F!important;color:#1A2B57!important;box-shadow:0 3px 0 #D9A400}
