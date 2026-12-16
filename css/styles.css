@@ -4152,3 +4152,21 @@ body.connect-page .connect-hero .hero-art img{aspect-ratio:2/1;max-height:640px;
     aspect-ratio:4/3;max-height:340px;border-radius:0}
   body.connect-page .connect-hero .hero-art img{aspect-ratio:5/4;max-height:340px;object-position:50% 50%}
 }
+
+/* Join and Why hero photos: true edge-to-edge full bleed like Parent/Connect.
+   Why keeps Kash on the slide only; duplicate lobby mural removed. */
+.hero.join-hero,.hero.why-hero{padding-bottom:0}
+.hero.join-hero::after,.hero.why-hero::after{display:none}
+.join-hero .hero-art,.why-hero .hero-art{width:100vw;max-width:100vw;margin:22px calc(50% - 50vw) 0;position:relative;z-index:1}
+body.join-page .join-hero .hero-art img,body.why-lifted .why-hero .hero-art img{display:block;flex:0 0 100vw;width:100vw;max-width:100vw;height:auto;aspect-ratio:21/9;max-height:520px;object-fit:cover;object-position:50% 35%;border-radius:0;box-shadow:none;transform:none!important}
+@media(max-width:1024px){body.join-page .join-hero .hero-art img,body.why-lifted .why-hero .hero-art img{aspect-ratio:16/9;max-height:420px}}
+@media(max-width:640px){.join-hero .hero-art,.why-hero .hero-art{margin-top:16px}body.join-page .join-hero .hero-art img,body.why-lifted .why-hero .hero-art img{aspect-ratio:4/3;max-height:340px;border-radius:0}}
+
+/* Homepage Watch cards: stronger clear gap below merged Because box.
+   Higher specificity beats the inline -60px-era rules; no overlap. */
+body .home-beginning-section{padding-bottom:34px}
+body .feature-cards{margin-top:38px;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+body .feature-card{transform:none}
+body .feature-card:hover{transform:translateY(-4px)}
+@media(max-width:900px){body .feature-cards{grid-template-columns:minmax(0,1fr);margin-top:32px}}
+@media(max-width:640px){body .home-beginning-section{padding-bottom:26px}body .feature-cards{margin-top:28px}}
