@@ -1365,3 +1365,56 @@ section[id], div[id], h2[id], h3[id] { scroll-margin-top: 132px; }
   .btn:hover,.nav-pills a:hover,.social-links a:hover { transform:none!important; }
   .hero-art img,.split img,.card > img { transform:none!important; }
 }
+
+/* Tablet overflow fixes found in rendered QA. */
+.hero-rich { width:100%; max-width:100%; aspect-ratio:auto!important; min-height:clamp(480px,58vw,640px); }
+.hero-content { width:min(800px,100%); }
+.site-header .logo img { display:block; }
+@media (max-width:1100px) {
+  .site-header { padding:8px 4%; }
+  .site-header .logo img { height:88px; max-width:210px; }
+  .nav-toggle-label {
+    display:flex; align-items:center; justify-content:center; width:50px; height:50px;
+    border-radius:16px; background:var(--pink); box-shadow:0 3px 0 var(--pink-dark);
+    cursor:pointer; flex:0 0 auto; margin-left:auto;
+  }
+  .nav-toggle-label span { display:block; width:24px; height:3px; background:#fff; border-radius:3px; position:relative; }
+  .nav-toggle-label span::before,.nav-toggle-label span::after {
+    content:''; display:block; width:24px; height:3px; background:#fff; border-radius:3px; position:absolute; left:0;
+  }
+  .nav-toggle-label span::before { top:-8px; }
+  .nav-toggle-label span::after { top:8px; }
+  .nav-pills {
+    display:none; position:absolute; top:100%; left:0; right:0; background:#fff;
+    flex-direction:column; align-items:stretch; gap:8px; padding:14px 4% 18px;
+    box-shadow:0 16px 30px rgba(26,43,87,.18); z-index:200;
+    max-height:calc(100dvh - 96px); overflow-y:auto;
+  }
+  .nav-pills a { padding:10px 16px; font-size:.9rem; text-align:center; }
+  .nav-toggle:checked ~ .nav-pills { display:flex; animation:nav-drop .28s ease both; }
+  .nav-toggle:checked ~ .nav-toggle-label { background:var(--pink-dark); }
+  .site-header.is-scrolled .logo img { height:62px; }
+  .site-header.is-scrolled .nav-toggle-label { width:44px; height:44px; }
+}
+@media (max-width:640px) {
+  .site-header .logo img { height:76px; }
+  .site-header.is-scrolled .logo img { height:56px!important; }
+}
+
+/* Keep emblem labels on one exact baseline; only artwork floats/pops. */
+.why-lifted .scholar-orb-btn:hover { --lift:-3px; }
+.why-lifted .scholar-orb-btn.is-open { --lift:0px; }
+.why-lifted .scholar-orb-btn.is-open .scholar-orb-art img { scale:1.035; }
+.why-lifted .scholar-orb-art img { transition:filter .3s ease, scale .3s ease; }
+@media (prefers-reduced-motion:reduce) {
+  .why-lifted .scholar-orb-btn.is-open .scholar-orb-art img { scale:1; }
+}
+
+/* Final header compaction: premium logo presence without a tall sticky bar. */
+.site-header { padding-top:8px; padding-bottom:8px; }
+.site-header .logo img { height:clamp(88px,7.5vw,108px); }
+html { scroll-padding-top:124px; }
+section[id],div[id],h2[id],h3[id] { scroll-margin-top:124px; }
+@media (max-width:1280px) { .site-header .logo img { height:88px; } }
+@media (max-width:1100px) { .site-header .logo img { height:84px; } }
+@media (max-width:640px) { .site-header .logo img { height:72px; } }
