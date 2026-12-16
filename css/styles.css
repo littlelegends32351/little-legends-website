@@ -1999,3 +1999,36 @@ section[id],div[id],h2[id],h3[id] { scroll-margin-top:124px; }
   .mascot-pixie:hover,
   .mascot-chips li:hover { transform: none; }
 }
+/* Legend Scholar selected emblems: one rounded outer card, no inner square. */
+.scholar-orb-btn.is-open .scholar-orb,
+.why-lifted .scholar-orb-btn.is-open .scholar-orb {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+.why-lifted .scholar-orb-btn.is-open::after {
+  background: radial-gradient(circle at 50% 28%, rgba(255,255,255,.82), rgba(255,255,255,.18) 58%, transparent 76%);
+  box-shadow:
+    0 0 0 2px rgba(255,210,63,.55),
+    0 24px 44px rgba(217,164,0,.24),
+    inset 0 2px 0 rgba(255,255,255,.9);
+  opacity: 1;
+}
+.why-lifted .scholar-orb-btn.legend.is-open .scholar-placeholder-art {
+  box-shadow:
+    inset -16px -20px 30px rgba(80,0,45,.34),
+    inset 14px 16px 26px rgba(255,255,255,.52),
+    0 9px 0 rgba(142,20,88,.48),
+    0 30px 44px rgba(142,20,88,.38);
+}
+/* Keyboard focus reuses the same rounded outer card instead of adding a second box. */
+.why-lifted .scholar-orb-btn:focus-visible {
+  outline: none;
+}
+.why-lifted .scholar-orb-btn:focus-visible::after {
+  opacity: 1;
+  box-shadow:
+    0 0 0 3px var(--navy),
+    0 24px 44px rgba(26,43,87,.24),
+    inset 0 2px 0 rgba(255,255,255,.9);
+}
