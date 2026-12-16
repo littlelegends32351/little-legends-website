@@ -3770,3 +3770,233 @@ body.connect-page .connect-route-link{
   }
 }
 
+
+/* Virtual Tour: Kash & Pixie guided gallery */
+.vt-open{cursor:pointer;border:0;font:inherit;background:linear-gradient(145deg,#FFC93C,#FF8C42 58%,#F0449E);color:#fff;box-shadow:inset 0 3px 5px rgba(255,255,255,.58),inset 0 -8px 12px rgba(120,20,70,.24),0 7px 0 #B02A6B,0 18px 30px rgba(240,68,158,.32)}
+.vt-overlay{position:fixed;inset:0;z-index:2000;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(16,24,54,.82);backdrop-filter:blur(6px)}
+.vt-overlay.is-open{display:flex}
+.vt-card{position:relative;width:min(980px,100%);max-height:94vh;overflow:auto;border-radius:28px;padding:22px;background:linear-gradient(160deg,#FFF9F0,#EAF6FF 55%,#FFEAF5);border:4px solid #fff;box-shadow:inset 0 4px 8px rgba(255,255,255,.9),0 10px 0 #7B2CBF,0 34px 70px rgba(8,14,40,.55)}
+.vt-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.vt-guide-avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;border:4px solid #FFC93C;box-shadow:0 6px 0 #E09F1F,0 14px 24px rgba(26,43,87,.3);flex:0 0 auto}
+.vt-bubble{position:relative;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 6px 0 rgba(43,159,227,.35),0 14px 26px rgba(26,43,87,.16);color:#1A2B57;font-weight:700}
+.vt-bubble strong{color:#D63384}
+.vt-close{margin-left:auto;flex:0 0 auto;width:46px;height:46px;border:0;border-radius:50%;cursor:pointer;background:linear-gradient(145deg,#FF7EB6,#F0449E);color:#fff;font-size:1.3rem;font-weight:900;box-shadow:0 5px 0 #B02A6B,0 12px 22px rgba(240,68,158,.35)}
+.vt-stage{position:relative;border-radius:22px;overflow:hidden;background:#14224A;box-shadow:inset 0 0 0 4px rgba(255,255,255,.85),0 8px 0 #2B9FE3,0 24px 44px rgba(26,43,87,.35)}
+.vt-stage img{display:block;width:100%;height:min(56vh,540px);object-fit:contain;background:#14224A;animation:vtKen 9s ease-in-out infinite alternate}
+@keyframes vtKen{from{transform:scale(1)}to{transform:scale(1.045)}}
+.vt-caption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(20,34,74,.92);color:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 6px 0 rgba(255,201,60,.85)}
+.vt-caption h3{margin:0 0 2px;font-size:1.25rem;color:#FFC93C}
+.vt-caption p{margin:0;font-weight:650}
+.vt-nav{position:absolute;top:50%;translate:0 -50%;width:52px;height:52px;border:3px solid #fff;border-radius:50%;cursor:pointer;background:linear-gradient(145deg,#55C2FF,#1477BC);color:#fff;font-size:1.5rem;font-weight:900;box-shadow:0 6px 0 #0F5E94,0 16px 28px rgba(10,40,80,.4);z-index:2}
+.vt-prev{left:12px}.vt-next{right:12px}
+.vt-count{position:absolute;top:12px;right:12px;background:rgba(20,34,74,.92);color:#fff;font-weight:800;border-radius:999px;padding:5px 13px;z-index:2}
+.vt-thumbs{display:flex;gap:10px;overflow-x:auto;padding:16px 4px 6px;scrollbar-width:thin}
+.vt-thumb{flex:0 0 auto;width:104px;border:3px solid transparent;border-radius:14px;padding:0;cursor:pointer;background:#fff;box-shadow:0 5px 0 rgba(26,43,87,.22);overflow:hidden}
+.vt-thumb img{display:block;width:100%;height:62px;object-fit:cover}
+.vt-thumb span{display:block;font-size:.68rem;font-weight:800;color:#1A2B57;padding:4px 2px}
+.vt-thumb[aria-current="true"]{border-color:#F0449E;box-shadow:0 5px 0 #B02A6B}
+.vt-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px}
+@media(max-width:640px){.vt-card{padding:14px;border-radius:22px}.vt-guide-avatar{width:48px;height:48px}.vt-bubble{font-size:.92rem;padding:10px 12px}.vt-stage img{height:42vh}.vt-nav{width:44px;height:44px}.vt-caption h3{font-size:1.05rem}.vt-caption p{font-size:.9rem}.vt-thumb{width:84px}.vt-cta .btn{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){.vt-stage img{animation:none}}
+
+/* Phone loading stability: Why Choose Us + Join.
+   Keep intrinsic media, grid tracks, and 3D motion inside the viewport while
+   fonts/images finish loading. This is a containment layer, not a redesign. */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+body.why-lifted,
+body.join-page {
+  width: 100%;
+  min-width: 0;
+}
+body.why-lifted img,
+body.why-lifted svg,
+body.why-lifted video,
+body.why-lifted canvas,
+body.why-lifted iframe,
+body.join-page img,
+body.join-page svg,
+body.join-page video,
+body.join-page canvas,
+body.join-page iframe {
+  max-width: 100%;
+}
+body.why-lifted img,
+body.join-page img {
+  height: auto;
+}
+body.why-lifted .site-header,
+body.why-lifted .hero,
+body.why-lifted .section,
+body.why-lifted .section-alt,
+body.why-lifted .site-footer,
+body.join-page .site-header,
+body.join-page .hero,
+body.join-page .section,
+body.join-page .section-alt,
+body.join-page .site-footer {
+  max-width: 100%;
+  min-width: 0;
+}
+body.why-lifted .hero,
+body.join-page .hero {
+  overflow-x: clip;
+}
+body.why-lifted .hero-art,
+body.join-page .hero-art {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin-inline: auto;
+}
+body.why-lifted .hero-art img,
+body.join-page .hero-art img {
+  display: block;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  object-fit: contain;
+}
+body.why-lifted .showcase-frame,
+body.why-lifted .legend-scholar-artwork {
+  max-width: 100%;
+}
+body.why-lifted .card-grid,
+body.why-lifted .promise-grid,
+body.why-lifted .age-tiles,
+body.why-lifted .scholar-orbs,
+body.why-lifted .occasional-cards,
+body.join-page .card-grid,
+body.join-page .join-steps,
+body.join-page .join-team-grid {
+  max-width: 100%;
+  min-width: 0;
+}
+body.why-lifted .card-grid > *,
+body.why-lifted .promise-grid > *,
+body.why-lifted .age-tiles > *,
+body.why-lifted .scholar-orbs > *,
+body.why-lifted .occasional-cards > *,
+body.join-page .card-grid > *,
+body.join-page .join-steps > *,
+body.join-page .join-team-grid > * {
+  min-width: 0;
+  max-width: 100%;
+}
+body.why-lifted .btn,
+body.join-page .btn {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: break-word;
+  text-align: center;
+}
+body.join-page a[href^="mailto:"] {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  body.why-lifted .section,
+  body.join-page .section {
+    width: 100%;
+    padding-inline: 16px;
+  }
+  body.why-lifted .hero,
+  body.join-page .hero {
+    padding-inline: 16px;
+  }
+  body.why-lifted .hero-art,
+  body.join-page .hero-art {
+    gap: 12px;
+  }
+  /* Why has two hero photos; reserve each half of the row before either loads. */
+  body.why-lifted .hero-art img {
+    width: calc(50% - 6px);
+    max-width: calc(50% - 6px);
+  }
+  body.join-page .hero-art img {
+    width: auto;
+    max-width: 100%;
+  }
+  body.why-lifted .card-grid,
+  body.join-page .card-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  body.why-lifted .promise-grid,
+  body.why-lifted .age-tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  body.why-lifted .scholar-orbs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  body.why-lifted .legend-scholar-section {
+    width: calc(100% - 24px);
+    max-width: calc(100% - 24px);
+  }
+  body.why-lifted .occasional-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.join-page .join-steps {
+    width: min(100%, 330px);
+    max-width: 100%;
+    margin-inline: auto;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.join-page .join-team-grid {
+    width: min(100%, 430px);
+    max-width: 100%;
+    margin-inline: auto;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.join-page .refer-promo {
+    width: calc(100% - 32px);
+    max-width: calc(100% - 32px);
+    margin-inline: auto;
+  }
+  body.join-page .quote-banner {
+    width: calc(100% - 32px);
+    max-width: calc(100% - 32px);
+    margin-inline: auto;
+  }
+}
+@media (max-width: 640px) and (hover: none) {
+  /* Touch devices do not need hover rotation/scale, which can briefly widen
+     the visual bounds of edge cards. Vertical lift and tap compression stay. */
+  body.why-lifted .card:hover,
+  body.why-lifted .promise-card:hover,
+  body.why-lifted .age-tile:hover,
+  body.why-lifted .occasional-card:hover,
+  body.why-lifted .scholar-orb-btn:hover,
+  body.why-lifted .legend-scholar-artwork:hover,
+  body.why-lifted .showcase-frame:hover,
+  body.why-lifted .btn:hover,
+  body.join-page .card:hover,
+  body.join-page .join-steps .step:hover,
+  body.join-page .join-role-card:hover,
+  body.join-page .refer-promo:hover,
+  body.join-page .btn:hover {
+    transform: translateY(-4px);
+  }
+  body.why-lifted .legend-scholar-artwork {
+    transform: none;
+  }
+  body.why-lifted .showcase-frame {
+    transform: none;
+  }
+}
+/* Preserve Virtual Tour's intentional fixed image stages under the generic
+   responsive-image rule above. */
+body.why-lifted .vt-guide-avatar,
+body.join-page .vt-guide-avatar { height: 64px; }
+body.why-lifted .vt-stage img,
+body.join-page .vt-stage img { height: min(56vh, 540px); }
+body.why-lifted .vt-thumb img,
+body.join-page .vt-thumb img { height: 62px; }
+@media (max-width: 640px) {
+  body.why-lifted .vt-guide-avatar,
+  body.join-page .vt-guide-avatar { height: 48px; }
+  body.why-lifted .vt-stage img,
+  body.join-page .vt-stage img { height: 42vh; }
+}
+
