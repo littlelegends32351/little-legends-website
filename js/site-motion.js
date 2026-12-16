@@ -5,7 +5,8 @@
   var revealTargets = document.querySelectorAll(
     '.section-title,.card,.feature-card,.step,.testimonial-card,.faq-item,' +
     '.split > *,.quote-banner,.refer-promo,.legend-scholar-section,.form-card,' +
-    '.age-tile,.occasional-tile,.scholar-orb-btn,.legend-scholar-home'
+    '.age-tile,.occasional-tile,.scholar-orb-btn,.legend-scholar-home,' +
+    '.meals-banner,.welcome-flow,.free-guide,.waitlist-cta-panel,.site-panel,.parent-panel'
   );
   if ('IntersectionObserver' in window) {
     var groups = new Map();
