@@ -16,9 +16,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/styles.css?v=why-refine1">
+<link rel="stylesheet" href="../css/styles.css?v=why-lifted3d3">
 <meta name="robots" content="noindex,nofollow,noarchive"></head>
-<body>
+<body class="why-lifted">
 
 <header class="site-header">
   <a class="logo" href="../index.html"><img src="https://legendschildcare.com/images/logo-transparent.png" style="background:transparent" alt="Little Legends Learning Loft logo"></a>
@@ -149,17 +149,17 @@
   <div class="scholar-selector" data-disclosure-group>
     <div class="scholar-orbs" role="group" aria-label="Choose a signature enrichment program to learn more">
     <button type="button" class="scholar-orb-btn shield is-open" data-disclosure-btn aria-expanded="true" aria-controls="scholar-panel-legend-shield" id="scholar-btn-legend-shield" aria-label="Learn more about Legend Shield, Safety and Life Skills">
-      <span class="scholar-orb scholar-orb-art" aria-hidden="true"><img src="../images/legend-shield-3d.jpg" alt=""></span>
+      <span class="scholar-orb scholar-orb-art" aria-hidden="true"><img src="../images/legend-shield-3d.png" alt=""></span>
       <span class="scholar-orb-name">Legend Shield</span>
       <span class="learn-more">Learn More <span class="learn-more-chevron" aria-hidden="true">▾</span></span>
     </button>
-    <button type="button" class="scholar-orb-btn bucks" data-disclosure-btn aria-expanded="false" aria-controls="scholar-panel-legend-bucks" id="scholar-btn-legend-bucks" aria-label="Learn more about Legend Bucks, Financial Literacy">
-      <span class="scholar-orb scholar-orb-art" aria-hidden="true"><img src="../images/kash-vault-3d.jpg" alt=""></span>
-      <span class="scholar-orb-name">Legend Bucks</span>
+    <button type="button" class="scholar-orb-btn bucks" data-disclosure-btn aria-expanded="false" aria-controls="scholar-panel-kash-vault" id="scholar-btn-kash-vault" aria-label="Learn more about Kash Vault, Financial Literacy">
+      <span class="scholar-orb scholar-orb-art" aria-hidden="true"><img src="../images/kash-vault-3d.png" alt=""></span>
+      <span class="scholar-orb-name">Kash Vault</span>
       <span class="learn-more">Learn More <span class="learn-more-chevron" aria-hidden="true">▾</span></span>
     </button>
     <button type="button" class="scholar-orb-btn legend" data-disclosure-btn aria-expanded="false" aria-controls="scholar-panel-i-am-legend" id="scholar-btn-i-am-legend" aria-label="Learn more about I Am Legend, Confidence and Emotional Wellness">
-      <span class="scholar-orb" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg></span>
+      <span class="scholar-orb scholar-orb-art" aria-hidden="true"><img src="../images/i-am-legend-3d.png" alt=""></span>
       <span class="scholar-orb-name">I Am Legend</span>
       <span class="learn-more">Learn More <span class="learn-more-chevron" aria-hidden="true">▾</span></span>
     </button>
@@ -171,9 +171,9 @@
         <p>Empowering our Little Legends with age-appropriate safety awareness, essential life skills and the confidence to make safe choices and seek help when needed.</p>
       </div>
     </div>
-    <div class="disclosure-panel scholar-panel" id="scholar-panel-legend-bucks" role="region" aria-labelledby="scholar-btn-legend-bucks">
+    <div class="disclosure-panel scholar-panel" id="scholar-panel-kash-vault" role="region" aria-labelledby="scholar-btn-kash-vault">
       <div class="disclosure-panel-inner">
-        <h3>Legend Bucks</h3>
+        <h3>Kash Vault</h3>
         <p class="legend-scholar-program-type">Financial Literacy</p>
         <p>Introducing our Little Legends to foundational money concepts, responsible decision-making and healthy financial habits through engaging, age-appropriate experiences.</p>
       </div>
@@ -289,6 +289,25 @@ document.querySelectorAll('[data-disclosure-group]').forEach(function(group) {
 });
 </script>
 <noscript><style>.disclosure-panel{max-height:none!important;opacity:1!important;visibility:visible!important}.learn-more{display:none}</style></noscript>
+<script data-lifted-tilt>
+(function(){
+  if (!window.matchMedia('(hover:hover) and (pointer:fine)').matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('.why-lifted .promise-card,.why-lifted .age-tile,.why-lifted .occasional-tile,.why-lifted .scholar-orb-btn').forEach(function(el){
+    var frame=0;
+    el.addEventListener('pointermove',function(e){
+      if(frame) return;
+      frame=requestAnimationFrame(function(){
+        var r=el.getBoundingClientRect();
+        var x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+        el.style.setProperty('--ry',(x*9).toFixed(2)+'deg');
+        el.style.setProperty('--rx',(-y*8).toFixed(2)+'deg');
+        frame=0;
+      });
+    });
+    el.addEventListener('pointerleave',function(){el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg');});
+  });
+})();
+</script>
 <script data-header-shrink>
 (function(){var h=document.querySelector('.site-header');if(!h)return;var ticking=false;function update(){h.classList.toggle('is-scrolled',window.scrollY>24);ticking=false;}function onScroll(){if(!ticking){ticking=true;window.requestAnimationFrame(update);}}window.addEventListener('scroll',onScroll,{passive:true});update();})();
 </script>
