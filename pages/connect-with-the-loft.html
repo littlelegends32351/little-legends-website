@@ -68,11 +68,11 @@
         <input type="email" id="email" name="email" required>
         <label for="phone">Phone</label>
         <input type="tel" id="phone" name="phone" required>
-        <label for="child-name">Child&rsquo;s Name</label>
-        <input type="text" id="child-name" name="child-name" required>
-        <label for="child-birthday">Child&rsquo;s Birthday</label>
+        <label for="child-name">Child&rsquo;s Name <span style="font-weight:600;color:#555">(optional for general questions)</span></label>
+        <input type="text" id="child-name" name="child-name" autocomplete="off">
+        <label for="child-birthday">Child&rsquo;s Birthday <span style="font-weight:600;color:#555">(optional)</span></label>
         <input type="date" id="child-birthday" name="child-birthday">
-        <label for="start-date">Anticipated Start Date</label>
+        <label for="start-date">Anticipated Start Date <span style="font-weight:600;color:#555">(optional)</span></label>
         <input type="date" id="start-date" name="start-date">
         <label for="message">Message</label>
         <textarea id="message" name="message" rows="4" required></textarea>
@@ -116,7 +116,7 @@
     </div>
     <div class="faq-item">
       <button type="button" class="faq-q" aria-expanded="false">Can I check in on my child during the day? <span class="faq-icon">＋</span></button>
-      <div class="faq-a"><p>Absolutely. Our secure WatchMeGrow parent cameras give you a clear live view of your child&rsquo;s classroom during your weekly viewing time. Diaper changing areas are blacked out for privacy.</p></div>
+      <div class="faq-a"><p>Absolutely. Our secure WatchMeGrow parent cameras give you a clear live view of your child&rsquo;s classroom during your set daily viewing window. Diaper changing areas are blacked out for privacy.</p></div>
     </div>
     <div class="faq-item">
       <button type="button" class="faq-q" aria-expanded="false">How do I enroll my child? <span class="faq-icon">＋</span></button>
