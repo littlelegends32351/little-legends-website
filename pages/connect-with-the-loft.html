@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/styles.css?v=motion-align1">
 </head>
 <body>
 
@@ -99,6 +99,40 @@
   </div>
 </section>
 
+<section class="section faq-section" id="faqs" aria-label="Frequently asked questions">
+  <h2 class="section-title">❓ <span class="w-blue">Questions?</span> <span class="w-pink">We've Got Answers</span></h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">What ages do you serve? <span class="faq-icon">＋</span></button>
+      <div class="faq-a"><p>We welcome children from 6 weeks to 12 years old, from our Infant Legends all the way through School-Age Legends.</p></div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">What are your hours? <span class="faq-icon">＋</span></button>
+      <div class="faq-a"><p>Our hours are Monday through Friday, 6:00 AM to 6:00 PM, built for working families.</p></div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">Are meals included? <span class="faq-icon">＋</span></button>
+      <div class="faq-a"><p>Yes! Nutritious breakfast, lunch, and snack are served fresh every day and included in tuition. The lunchbox stays home.</p></div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">Can I check in on my child during the day? <span class="faq-icon">＋</span></button>
+      <div class="faq-a"><p>Absolutely. Our secure WatchMeGrow parent cameras give you a clear live view of your child&rsquo;s classroom during your weekly viewing time. Diaper changing areas are blacked out for privacy.</p></div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">How do I enroll my child? <span class="faq-icon">＋</span></button>
+      <div class="faq-a"><p>It&rsquo;s three simple steps: complete the enrollment form, submit health and required documents, and pay the $50 registration fee to complete enrollment. Join the interest list to get started.</p></div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">What curriculum do you use? <span class="faq-icon">＋</span></button>
+      <div class="faq-a"><p>We use the Experience Curriculum, which makes learning feel like play, plus signature enrichment programs built into tuition.</p></div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">Where are you located? <span class="faq-icon">＋</span></button>
+      <div class="faq-a"><p>You'll find us at 803 E. Jefferson Street in Quincy, Florida. Call us at 850-627-4061 or email enrollment@littlelegendsloft.com with any questions.</p></div>
+    </div>
+  </div>
+</section>
+
 <div class="quote-banner">
   Because every question matters, and every Legend&rsquo;s story is worth celebrating.
 </div>
@@ -137,5 +171,18 @@
   </div>
 </footer>
 
+<script>
+document.querySelectorAll('.faq-q').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    var item = btn.closest('.faq-item');
+    item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+  });
+});
+</script>
+<script data-header-shrink>
+(function(){var h=document.querySelector('.site-header');if(!h)return;var ticking=false;function update(){h.classList.toggle('is-scrolled',window.scrollY>24);ticking=false;}function onScroll(){if(!ticking){ticking=true;window.requestAnimationFrame(update);}}window.addEventListener('scroll',onScroll,{passive:true});update();})();
+</script>
+<script src="../js/site-motion.js?v=1" defer></script>
 </body>
 </html>

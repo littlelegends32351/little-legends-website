@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/styles.css?v=motion-align1">
 <style>
 .hero-rich-sub {
   position: relative;
@@ -43,6 +43,23 @@
   -webkit-background-clip: text; background-clip: text; color: transparent;
   font-weight: 900;
 }
+
+.mission-vision-flow {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(28px, 5vw, 56px);
+}
+.mission-vision-flow .mv-block { position: relative; padding-top: 22px; }
+.mission-vision-flow .mv-block::before {
+  content: ""; position: absolute; top: 0; left: 0; width: 72px; height: 6px; border-radius: 999px;
+}
+.mission-vision-flow .mv-mission::before { background: linear-gradient(90deg, #F0449E, #FF8C42); }
+.mission-vision-flow .mv-vision::before { background: linear-gradient(90deg, #2B9FE3, #9B5DE5); }
+.mission-vision-flow h3 { font-size: 1.7rem; color: var(--navy); margin: 0 0 12px; font-weight: 900; }
+.mission-vision-flow p { font-size: 1.12rem; line-height: 1.8; color: #3a3a4a; margin: 0; }
+@media (max-width: 700px) { .mission-vision-flow { grid-template-columns: 1fr; gap: 34px; } }
 </style>
 </head>
 <body>
@@ -80,6 +97,19 @@
       <p>At Little Legends Learning Loft, we believe childhood is the beginning of a lifelong story, and every story deserves a strong, beautiful start. These early years shape how children learn, how they grow, and who they will one day become. The quality of care children receive in these years leaves a lasting impact on their confidence, their curiosity, and their ability to succeed.</p>
       <p>We created the Loft with one clear purpose: to pour into our Legends and help build the foundation for tomorrow&rsquo;s leaders. Here, children are not just cared for; they are celebrated, encouraged, and inspired.</p>
       <p>Our vision is simple yet powerful: to help raise confident, kind, and capable children who will grow into productive citizens and shining examples of leadership in their community. We know that when children feel safe, loved, and supported, they thrive, and when families feel confident in their child&rsquo;s care, they too can flourish.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-label="Our mission and vision">
+  <div class="mission-vision-flow">
+    <div class="mv-block mv-mission">
+      <h3>Our Mission</h3>
+      <p>To provide safe, loving, and enrichment-focused care that lays the foundation for lifelong success. We are committed to guiding, encouraging, and celebrating every child so they grow with confidence, curiosity, and kindness.</p>
+    </div>
+    <div class="mv-block mv-vision">
+      <h3>Our Vision</h3>
+      <p>To be a trusted family-owned learning center in Quincy, a place where every child feels valued, every parent feels supported, and our community grows stronger through the Legends we help raise.</p>
     </div>
   </div>
 </section>
@@ -128,5 +158,9 @@
   </div>
 </footer>
 
+<script data-header-shrink>
+(function(){var h=document.querySelector('.site-header');if(!h)return;var ticking=false;function update(){h.classList.toggle('is-scrolled',window.scrollY>24);ticking=false;}function onScroll(){if(!ticking){ticking=true;window.requestAnimationFrame(update);}}window.addEventListener('scroll',onScroll,{passive:true});update();})();
+</script>
+<script src="../js/site-motion.js?v=1" defer></script>
 </body>
 </html>
