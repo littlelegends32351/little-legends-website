@@ -4063,4 +4063,12 @@ body.connect-page .connect-hero .hero-art img{
     border-radius:26px}
 }
 
-
+/* Homepage beginning and village message: one compact combined 3D card. */
+.home-beginning-village{max-width:920px}
+.home-beginning-village>p{max-width:790px;margin-inline:auto;line-height:1.65}
+.home-beginning-village>p+p{margin-top:14px}
+.home-beginning-village>.big-close{margin-top:18px!important;line-height:1.25}
+@media(max-width:700px){
+  .home-beginning-village>p{line-height:1.58}
+  .home-beginning-village>.big-close{font-size:1.32rem}
+}
