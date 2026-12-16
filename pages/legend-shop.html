@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/styles.css?v=nav5">
+<link rel="stylesheet" href="../css/styles.css?v=why-refine1">
 <style>
 .shop-hero .tagline{font-size:1.6rem}
 body{background:linear-gradient(180deg,#1E9BEB 0%,#35C4F3 35%,#7BD957 75%,#FFD23F 100%)}
@@ -196,6 +196,9 @@ html,body{width:100%;max-width:100vw;overflow-x:hidden}
 <script>
 document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){btn.closest('.faq-item').classList.toggle('open');});});
 document.getElementById('guide-form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-note').textContent='Free guide signup opens soon. Join us at launch.';});
+</script>
+<script data-header-shrink>
+(function(){var h=document.querySelector('.site-header');if(!h)return;var ticking=false;function update(){h.classList.toggle('is-scrolled',window.scrollY>24);ticking=false;}function onScroll(){if(!ticking){ticking=true;window.requestAnimationFrame(update);}}window.addEventListener('scroll',onScroll,{passive:true});update();})();
 </script>
 </body>
 </html>
