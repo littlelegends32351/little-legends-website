@@ -16,9 +16,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/styles.css?v=motion-align1-footercredit1-flatcards1-dotcopy1-iconcenter3-contrast1-footercredit2-nofade1-faqnavy1">
+<link rel="stylesheet" href="../css/styles.css?v=motion-align1-footercredit1-flatcards1-dotcopy1-iconcenter3-contrast1-footercredit2-nofade1-faqnavy1-footerdiscreet1-connectclean1">
 </head>
-<body>
+<body class="connect-page">
 
 <header class="site-header">
   <a class="logo" href="../index.html"><img src="https://legendschildcare.com/images/logo-transparent.png" style="background:transparent" alt="Little Legends Learning Loft logo"></a>
@@ -35,7 +35,7 @@
   </nav>
 </header>
 
-<section class="hero">
+<section class="hero connect-hero">
   <h1 class="rainbow-title">Connect With The Loft</h1>
   <p class="tagline">Have questions? We&rsquo;d love to hear from you!</p>
   <div class="hero-art">
@@ -43,18 +43,18 @@
   </div>
 </section>
 
-<section class="section">
-  <div class="split">
-    <div class="form-card"><span class="site-panel-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7L4 7v10h16V7l-8 5z"/></svg></span>
-      <h2 class="section-title" style="margin-bottom:10px">Send Us a <span class="accent-pink">Message</span></h2>
-      <p style="text-align:center;margin-bottom:6px">Families are part of the story we&rsquo;re building every day. Send us a message and a member of our team will reach out as soon as possible.</p>
+<section class="section connect-main-section">
+  <div class="split connect-layout">
+    <div class="form-card connect-form-card"><span class="site-panel-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7L4 7v10h16V7l-8 5z"/></svg></span>
+      <h2 class="section-title connect-form-title">Send Us a <span class="accent-pink">Message</span></h2>
+      <p class="connect-form-intro">Families are part of the story we&rsquo;re building every day. Send us a message and a member of our team will reach out as soon as possible.</p>
       <form action="https://formsubmit.co/connect@littlelegendsloft.com" method="POST">
         <input type="hidden" name="_subject" value="New Contact Form Submission - Little Legends">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_next" value="https://legendschildcare.com/pages/thank-you-contact.html">
         <label for="topic">What is this about?</label>
-        <select id="topic" name="Topic" required style="width:100%;padding:13px 16px;border:2px solid #E2E8F0;border-radius:12px;font-size:1rem;font-family:inherit;background:#fff;color:#1a2b57">
+        <select class="connect-topic-select" id="topic" name="Topic" required>
           <option value="" disabled selected>Choose one...</option>
           <option value="Get to Know Little Legends">Get to Know Little Legends</option>
           <option value="Explore Enrollment">Explore Enrollment</option>
@@ -68,38 +68,37 @@
         <input type="email" id="email" name="email" required>
         <label for="phone">Phone</label>
         <input type="tel" id="phone" name="phone" required>
-        <label for="child-name">Child&rsquo;s Name <span style="font-weight:700;color:#344054">(optional for general questions)</span></label>
+        <label for="child-name">Child&rsquo;s Name <span class="connect-optional-note">(optional for general questions)</span></label>
         <input type="text" id="child-name" name="child-name" autocomplete="off">
-        <label for="child-birthday">Child&rsquo;s Birthday <span style="font-weight:700;color:#344054">(optional)</span></label>
+        <label for="child-birthday">Child&rsquo;s Birthday <span class="connect-optional-note">(optional)</span></label>
         <input type="date" id="child-birthday" name="child-birthday">
-        <label for="start-date">Anticipated Start Date <span style="font-weight:700;color:#344054">(optional)</span></label>
+        <label for="start-date">Anticipated Start Date <span class="connect-optional-note">(optional)</span></label>
         <input type="date" id="start-date" name="start-date">
         <label for="message">Message</label>
         <textarea id="message" name="message" rows="4" required></textarea>
-        <div style="text-align:center">
-          <button type="submit" class="btn blue" style="border:none;cursor:pointer">Submit</button>
+        <div class="connect-submit-wrap">
+          <button type="submit" class="btn blue connect-submit">Submit</button>
         </div>
       </form>
     </div>
-    <div>
-      <div class="card blue" style="text-align:left"><span class="site-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l10 9h-3v9h-5v-6h-4v6H5v-9H2L12 3z"/></svg></span>
-        <h2 class="section-title" style="text-align:left">Visit the <span class="accent-blue">Loft</span></h2>
-        <img src="https://legendschildcare.com/images/front-desk-welcome.jpg" alt="A family being welcomed at the Little Legends Learning Loft front desk" style="width:100%;border-radius:16px;margin-bottom:16px;box-shadow:var(--shadow)">
-        <p style="font-size:1.15rem;margin-bottom:10px">803 E Jefferson St, Quincy, FL 32351</p>
-        <p style="font-size:1.15rem;margin-bottom:10px"><a href="tel:+18506274061" style="color:var(--blue-dark);font-weight:700">850-627-4061</a></p>
-        <p style="font-size:1.15rem;margin-bottom:10px"><a href="mailto:connect@littlelegendsloft.com" style="color:var(--blue-dark);font-weight:700">connect@littlelegendsloft.com</a></p>
-        <p style="font-size:1.15rem;margin-bottom:4px"><strong>Hours of Operation</strong></p>
-        <p style="font-size:1.15rem;margin-bottom:10px">Monday – Friday: 6:00 AM – 6:00 PM</p>
+    <div class="connect-side">
+      <div class="card blue connect-visit-card"><span class="site-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l10 9h-3v9h-5v-6h-4v6H5v-9H2L12 3z"/></svg></span>
+        <h2 class="section-title connect-visit-title">Visit the <span class="accent-blue">Loft</span></h2>
+        <img class="connect-visit-image" src="https://legendschildcare.com/images/kash-pixie-together.jpg" alt="Kash the lion cub and Pixie the ladybug together in the Loft lobby">
+        <p class="connect-visit-line">803 E Jefferson St, Quincy, FL 32351</p>
+        <p class="connect-visit-line"><a class="connect-visit-link" href="tel:+18506274061">850-627-4061</a></p>
+        <p class="connect-visit-line"><a class="connect-visit-link" href="mailto:connect@littlelegendsloft.com">connect@littlelegendsloft.com</a></p>
+        <p class="connect-visit-hours-label"><strong>Hours of Operation</strong></p>
+        <p class="connect-visit-line">Monday – Friday: 6:00 AM – 6:00 PM</p>
       </div>
-      <br>
-      <div class="card orange" style="text-align:left"><span class="site-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4V5a2 2 0 0 1 2-2z"/><circle cx="8" cy="10.5" r="1.4" fill="#1A2B57"/><circle cx="12" cy="10.5" r="1.4" fill="#1A2B57"/><circle cx="16" cy="10.5" r="1.4" fill="#1A2B57"/></svg></span>
-        <p style="font-size:1.05rem"><strong>If you need immediate assistance, please call the Loft at 850.627.4061.</strong></p>
+      <div class="card orange connect-alert-card"><span class="site-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4V5a2 2 0 0 1 2-2z"/><circle cx="8" cy="10.5" r="1.4" fill="#1A2B57"/><circle cx="12" cy="10.5" r="1.4" fill="#1A2B57"/><circle cx="16" cy="10.5" r="1.4" fill="#1A2B57"/></svg></span>
+        <p class="connect-alert-copy"><strong>If you need immediate assistance, please call the Loft at 850.627.4061.</strong></p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section faq-section" id="faqs" aria-label="Frequently asked questions">
+<section class="section faq-section connect-faq-section" id="faqs" aria-label="Frequently asked questions">
   <h2 class="section-title">❓ <span class="w-blue">Questions?</span> <span class="w-pink">We've Got Answers</span></h2>
   <div class="faq-list">
     <div class="faq-item">
@@ -137,26 +136,26 @@
   </div>
 </section>
 
-<div class="quote-banner"><span class="site-panel-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.7C6.4 16.9 3 13.6 3 9.9 3 7.2 5 5 7.6 5c1.7 0 3.3.9 4.4 2.4C13.1 5.9 14.7 5 16.4 5 19 5 21 7.2 21 9.9c0 3.7-3.4 7-9 10.8z"/></svg></span>
+<div class="quote-banner connect-quote"><span class="site-panel-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.7C6.4 16.9 3 13.6 3 9.9 3 7.2 5 5 7.6 5c1.7 0 3.3.9 4.4 2.4C13.1 5.9 14.7 5 16.4 5 19 5 21 7.2 21 9.9c0 3.7-3.4 7-9 10.8z"/></svg></span>
   Because every question matters, and every Legend&rsquo;s story is worth celebrating.
 </div>
 
-<section class="section">
-  <div class="card-grid" style="max-width:900px;margin:0 auto">
-    <div class="card pink" style="text-align:center;padding:28px 20px"><span class="site-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7 1a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7zM2 21c.6-4 3.2-6 6.5-6s5.9 2 6.5 6H2zm14.2-.5c-.3-2.4-1.4-4.2-3.2-5.2 1-.5 2.1-.8 3.2-.8 2.9 0 5.1 1.8 5.8 5.5l-5.8.5z"/></svg></span>
-      <h3 style="font-size:1.3rem;margin-bottom:8px">Connect With Leadership</h3>
-      <p style="margin-bottom:12px">Your voice matters at Little Legends. Whether you're sharing feedback, addressing a concern, seeking leadership assistance, or exploring a meaningful partnership, we're here to listen.</p>
-      <a href="mailto:leadership@littlelegendsloft.com" style="font-weight:700;word-break:break-all">leadership@littlelegendsloft.com</a>
+<section class="section connect-routing-section">
+  <div class="card-grid connect-routing-grid">
+    <div class="card pink connect-route-card"><span class="site-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7 1a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7zM2 21c.6-4 3.2-6 6.5-6s5.9 2 6.5 6H2zm14.2-.5c-.3-2.4-1.4-4.2-3.2-5.2 1-.5 2.1-.8 3.2-.8 2.9 0 5.1 1.8 5.8 5.5l-5.8.5z"/></svg></span>
+      <h3 class="connect-route-title">Connect With Leadership</h3>
+      <p class="connect-route-copy">Your voice matters at Little Legends. Whether you're sharing feedback, addressing a concern, seeking leadership assistance, or exploring a meaningful partnership, we're here to listen.</p>
+      <a class="connect-route-link" href="mailto:leadership@littlelegendsloft.com">leadership@littlelegendsloft.com</a>
     </div>
-    <div class="card blue" style="text-align:center;padding:28px 20px"><span class="site-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.7C6.4 16.9 3 13.6 3 9.9 3 7.2 5 5 7.6 5c1.7 0 3.3.9 4.4 2.4C13.1 5.9 14.7 5 16.4 5 19 5 21 7.2 21 9.9c0 3.7-3.4 7-9 10.8z"/></svg></span>
-      <h3 style="font-size:1.3rem;margin-bottom:8px">Get to Know Little Legends</h3>
-      <p style="margin-bottom:12px">Curious about our approach, programs, or what makes the Loft different? Have questions about day-to-day family needs? We'd love to connect.</p>
-      <a href="mailto:connect@littlelegendsloft.com" style="font-weight:700;word-break:break-all">connect@littlelegendsloft.com</a>
+    <div class="card blue connect-route-card"><span class="site-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.7C6.4 16.9 3 13.6 3 9.9 3 7.2 5 5 7.6 5c1.7 0 3.3.9 4.4 2.4C13.1 5.9 14.7 5 16.4 5 19 5 21 7.2 21 9.9c0 3.7-3.4 7-9 10.8z"/></svg></span>
+      <h3 class="connect-route-title">Get to Know Little Legends</h3>
+      <p class="connect-route-copy">Curious about our approach, programs, or what makes the Loft different? Have questions about day-to-day family needs? We'd love to connect.</p>
+      <a class="connect-route-link" href="mailto:connect@littlelegendsloft.com">connect@littlelegendsloft.com</a>
     </div>
-    <div class="card green" style="text-align:center;padding:28px 20px"><span class="site-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="#1A2B57"/></svg></span>
-      <h3 style="font-size:1.3rem;margin-bottom:8px">Explore Enrollment</h3>
-      <p style="margin-bottom:12px">Ready to discover what's next for your Little Legend? Connect with us about our interest list, future tours, and enrollment information.</p>
-      <a href="mailto:enrollment@littlelegendsloft.com" style="font-weight:700;word-break:break-all">enrollment@littlelegendsloft.com</a>
+    <div class="card green connect-route-card"><span class="site-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="#1A2B57"/></svg></span>
+      <h3 class="connect-route-title">Explore Enrollment</h3>
+      <p class="connect-route-copy">Ready to discover what's next for your Little Legend? Connect with us about our interest list, future tours, and enrollment information.</p>
+      <a class="connect-route-link" href="mailto:enrollment@littlelegendsloft.com">enrollment@littlelegendsloft.com</a>
     </div>
   </div>
 </section>
@@ -166,9 +165,8 @@
   <a href="mailto:leadership@littlelegendsloft.com">leadership@littlelegendsloft.com</a> &nbsp;•&nbsp;
   850.627.4061<br>
   ©2026 Little Legends Learning Loft, Inc. All Rights Reserved.<br>
-  <div class="footer-credit-badge" aria-label="Business and design credits">
+  <div class="footer-credit" aria-label="Business and design credits">
     <span class="footer-credit-line footer-credit-family">Part of the McMillon Global Enterprises Family of Businesses</span>
-    <span class="footer-credit-separator" aria-hidden="true"></span>
     <span class="footer-credit-line footer-credit-design">A Digital Experience by Forever Young Designs</span>
     <span class="footer-credit-line footer-credit-services">Brand Strategy • Creative Direction • Website Design &amp; Management</span>
   </div>
