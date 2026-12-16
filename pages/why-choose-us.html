@@ -16,8 +16,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/styles.css">
-</head>
+<link rel="stylesheet" href="../css/styles.css?v=disclosure-preview1">
+<meta name="robots" content="noindex,nofollow,noarchive"></head>
 <body>
 
 <header class="site-header">
@@ -30,6 +30,7 @@
     <a href="why-choose-us.html" class="active">Why Choose Us</a>
     <a href="join-our-legend-family.html">Join Our Legend Family</a>
     <a href="parent-hub.html">Parent Hub</a>
+    <a href="legend-shop.html">Legend Shop</a>
     <a href="connect-with-the-loft.html">Connect With The Loft</a>
   </nav>
 </header>
@@ -70,44 +71,121 @@
 </section>
 
 <section class="section">
-  <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
-    <div class="card pink">
-      <h3>Our Mission</h3>
-      <p>To provide safe, loving, and enrichment-focused care that lays the foundation for lifelong success. We are committed to guiding, encouraging, and celebrating every child so they grow with confidence, curiosity, and kindness.</p>
+  <h2 class="section-title">Growing <span class="accent-blue">With Your Child</span></h2>
+  <div class="age-explorer" data-disclosure-group>
+    <div class="age-tiles" role="group" aria-label="Choose an age group to learn more">
+    <button type="button" class="age-tile pink is-open" data-disclosure-btn aria-expanded="true" aria-controls="age-panel-infant" id="age-btn-infant">
+      <span class="age-orb" aria-hidden="true">6w+</span>
+      <span class="age-tile-name">Infant Legends</span>
+      <span class="age-tile-range">6 weeks to 12 months</span>
+      <span class="learn-more">Learn More <span class="learn-more-chevron" aria-hidden="true">▾</span></span>
+    </button>
+    <button type="button" class="age-tile yellow" data-disclosure-btn aria-expanded="false" aria-controls="age-panel-toddler" id="age-btn-toddler">
+      <span class="age-orb" aria-hidden="true">1–3</span>
+      <span class="age-tile-name">Toddler Legends</span>
+      <span class="age-tile-range">1 to 3 years</span>
+      <span class="learn-more">Learn More <span class="learn-more-chevron" aria-hidden="true">▾</span></span>
+    </button>
+    <button type="button" class="age-tile purple" data-disclosure-btn aria-expanded="false" aria-controls="age-panel-preschool" id="age-btn-preschool">
+      <span class="age-orb" aria-hidden="true">3–4</span>
+      <span class="age-tile-name">Preschool Legends</span>
+      <span class="age-tile-range">3 to 4 years</span>
+      <span class="learn-more">Learn More <span class="learn-more-chevron" aria-hidden="true">▾</span></span>
+    </button>
+    <button type="button" class="age-tile blue" data-disclosure-btn aria-expanded="false" aria-controls="age-panel-school-age" id="age-btn-school-age">
+      <span class="age-orb" aria-hidden="true">5–12</span>
+      <span class="age-tile-name">School-Age Legends</span>
+      <span class="age-tile-range">5 to 12 years</span>
+      <span class="learn-more">Learn More <span class="learn-more-chevron" aria-hidden="true">▾</span></span>
+    </button>
     </div>
-    <div class="card blue">
-      <h3>Our Vision</h3>
-      <p>To be a trusted family-owned learning center in Quincy, a place where every child feels valued, every parent feels supported, and our community grows stronger through the Legends we help raise.</p>
+    <div class="disclosure-panel age-panel is-open" id="age-panel-infant" role="region" aria-labelledby="age-btn-infant">
+      <div class="disclosure-panel-inner">
+        <h3>Infant Legends <span class="age-panel-range">6 weeks to 12 months</span></h3>
+        <p>More than care, infants receive nurturing routines that build trust, security, and early brain development. With tummy time, sensory play, and gentle interaction, we focus on milestones like rolling, sitting, and early communication.</p>
+      </div>
     </div>
+    <div class="disclosure-panel age-panel" id="age-panel-toddler" role="region" aria-labelledby="age-btn-toddler">
+      <div class="disclosure-panel-inner">
+        <h3>Toddler Legends <span class="age-panel-range">1 to 3 years</span></h3>
+        <p>Our toddler program is all about discovery. Little Legends explore with busy hands and curious minds through music, movement, and hands-on activities. We help toddlers build independence, language skills, and social awareness while giving them plenty of space to play and grow safely.</p>
+      </div>
+    </div>
+    <div class="disclosure-panel age-panel" id="age-panel-preschool" role="region" aria-labelledby="age-btn-preschool">
+      <div class="disclosure-panel-inner">
+        <h3>Preschool Legends <span class="age-panel-range">3 to 4 years</span></h3>
+        <p>Preschool builds kindergarten readiness. Through pre-literacy, early math, and problem-solving activities, we guide children in developing both academic skills and emotional readiness. Creative play, art, and group learning prepare them for a smooth transition to &ldquo;big kid school.&rdquo;</p>
+      </div>
+    </div>
+    <div class="disclosure-panel age-panel" id="age-panel-school-age" role="region" aria-labelledby="age-btn-school-age">
+      <div class="disclosure-panel-inner">
+        <h3>School-Age Legends <span class="age-panel-range">5 to 12 years</span></h3>
+        <p>Our before- and after-school care goes beyond homework help. We provide enrichment activities, leadership opportunities, and a safe space for friendships. From academic support to fun clubs and projects, older Legends build confidence and responsibility while parents enjoy peace of mind.</p>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:22px">
+    <a class="btn blue" href="connect-with-the-loft.html">Book a Tour</a>
   </div>
 </section>
 
-<section class="section">
-  <h2 class="section-title">Growing <span class="accent-blue">With Your Child</span></h2>
-  <div class="card-grid">
-    <div class="card pink">
-      <h3>Infant Legends</h3>
-      <p><strong>6 weeks to 12 months</strong></p>
-      <p>More than care, infants receive nurturing routines that build trust, security, and early brain development. With tummy time, sensory play, and gentle interaction, we focus on milestones like rolling, sitting, and early communication.</p>
-    </div>
-    <div class="card yellow">
-      <h3>Toddler Legends</h3>
-      <p><strong>1 to 3 years</strong></p>
-      <p>Our toddler program is all about discovery. Little Legends explore with busy hands and curious minds through music, movement, and hands-on activities. We help toddlers build independence, language skills, and social awareness while giving them plenty of space to play and grow safely.</p>
-    </div>
-    <div class="card purple">
-      <h3>Preschool Legends</h3>
-      <p><strong>3 to 4 years</strong></p>
-      <p>Preschool builds kindergarten readiness. Through pre-literacy, early math, and problem-solving activities, we guide children in developing both academic skills and emotional readiness. Creative play, art, and group learning prepare them for a smooth transition to &ldquo;big kid school.&rdquo;</p>
-    </div>
-    <div class="card blue">
-      <h3>School-Age Legends</h3>
-      <p><strong>5 to 12 years</strong></p>
-      <p>Our before- and after-school care goes beyond homework help. We provide enrichment activities, leadership opportunities, and a safe space for friendships. From academic support to fun clubs and projects, older Legends build confidence and responsibility while parents enjoy peace of mind.</p>
+<section class="legend-scholar-section" id="legend-scholar-experience" aria-labelledby="legend-scholar-title">
+  <div class="legend-scholar-intro">
+    <img class="legend-scholar-artwork" src="../images/legend-scholar-experience.jpg" alt="The Legend Scholar Experience master artwork featuring Kash and Pixie in personalized navy-and-gold letterman jackets">
+    <div>
+      <p class="legend-scholar-kicker">Signature Enrichment Collection</p>
+      <h2 id="legend-scholar-title">The Legend Scholar Experience</h2>
+      <p class="legend-scholar-subheading">Beyond the Classroom. Beyond the Ordinary.</p>
+      <p class="legend-scholar-copy">At Little Legends Learning Loft, we believe preparing children for lifelong success goes beyond traditional academics. The Legend Scholar Experience is our signature enrichment collection designed to nurture the whole child through meaningful, age-appropriate experiences that build confidence, character, independence and essential life skills.</p>
+      <p class="legend-scholar-status">Coming to Little Legends</p>
     </div>
   </div>
-  <div style="text-align:center">
-    <a class="btn blue" href="connect-with-the-loft.html">Book a Tour</a>
+
+  <h3 class="legend-scholar-programs-title">Our Signature Enrichment Programs</h3>
+  <div class="scholar-selector" data-disclosure-group>
+    <div class="scholar-orbs" role="group" aria-label="Choose a signature enrichment program to learn more">
+    <button type="button" class="scholar-orb-btn shield is-open" data-disclosure-btn aria-expanded="true" aria-controls="scholar-panel-legend-shield" id="scholar-btn-legend-shield" aria-label="Learn more about Legend Shield, Safety and Life Skills">
+      <span class="scholar-orb" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z"/><path d="M8.5 12l2.4 2.4L15.7 9.6" fill="none" stroke="#1A2B57" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="scholar-orb-name">Legend Shield</span>
+      <span class="learn-more">Learn More <span class="learn-more-chevron" aria-hidden="true">▾</span></span>
+    </button>
+    <button type="button" class="scholar-orb-btn bucks" data-disclosure-btn aria-expanded="false" aria-controls="scholar-panel-legend-bucks" id="scholar-btn-legend-bucks" aria-label="Learn more about Legend Bucks, Financial Literacy">
+      <span class="scholar-orb" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="6.4" fill="none" stroke="#1A2B57" stroke-width="1.6"/><path d="M12 8.2v7.6M14.6 9.6c-.5-.8-1.4-1.2-2.6-1.2-1.5 0-2.6.8-2.6 2 0 2.9 5.4 1.5 5.4 3.9 0 1.2-1.2 2-2.8 2-1.3 0-2.3-.5-2.8-1.4" fill="none" stroke="#1A2B57" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+      <span class="scholar-orb-name">Legend Bucks</span>
+      <span class="learn-more">Learn More <span class="learn-more-chevron" aria-hidden="true">▾</span></span>
+    </button>
+    <button type="button" class="scholar-orb-btn legend" data-disclosure-btn aria-expanded="false" aria-controls="scholar-panel-i-am-legend" id="scholar-btn-i-am-legend" aria-label="Learn more about I Am Legend, Confidence and Emotional Wellness">
+      <span class="scholar-orb" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg></span>
+      <span class="scholar-orb-name">I Am Legend</span>
+      <span class="learn-more">Learn More <span class="learn-more-chevron" aria-hidden="true">▾</span></span>
+    </button>
+    </div>
+    <div class="disclosure-panel scholar-panel is-open" id="scholar-panel-legend-shield" role="region" aria-labelledby="scholar-btn-legend-shield">
+      <div class="disclosure-panel-inner">
+        <h3>Legend Shield</h3>
+        <p class="legend-scholar-program-type">Safety &amp; Life Skills</p>
+        <p>Empowering our Little Legends with age-appropriate safety awareness, essential life skills and the confidence to make safe choices and seek help when needed.</p>
+      </div>
+    </div>
+    <div class="disclosure-panel scholar-panel" id="scholar-panel-legend-bucks" role="region" aria-labelledby="scholar-btn-legend-bucks">
+      <div class="disclosure-panel-inner">
+        <h3>Legend Bucks</h3>
+        <p class="legend-scholar-program-type">Financial Literacy</p>
+        <p>Introducing our Little Legends to foundational money concepts, responsible decision-making and healthy financial habits through engaging, age-appropriate experiences.</p>
+      </div>
+    </div>
+    <div class="disclosure-panel scholar-panel" id="scholar-panel-i-am-legend" role="region" aria-labelledby="scholar-btn-i-am-legend">
+      <div class="disclosure-panel-inner">
+        <h3>I Am Legend</h3>
+        <p class="legend-scholar-program-type">Confidence &amp; Emotional Wellness</p>
+        <p>Nurturing positive self-identity, emotional awareness, resilience and self-confidence while encouraging every Legend to recognize their individual strengths.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="legend-scholar-closing">
+    <p>Because becoming a Legend is about more than what you learn. It’s about who you become.</p>
+    <p>From First Steps to Lifelong Success.</p>
   </div>
 </section>
 
@@ -133,40 +211,6 @@
   </div>
 </section>
 
-<hr class="rainbow-divider">
-<section class="section">
-  <h2 class="section-title">❓ <span class="w-blue">Questions?</span> <span class="w-pink">We've Got Answers</span></h2>
-  <div class="faq-list">
-    <div class="faq-item">
-      <button class="faq-q">What ages do you serve? <span class="faq-icon">＋</span></button>
-      <div class="faq-a"><p>We welcome children from 6 weeks to 12 years old, from our Infant Legends all the way through School-Age Legends.</p></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">What are your hours? <span class="faq-icon">＋</span></button>
-      <div class="faq-a"><p>Our hours are Monday through Friday, 6:00 AM to 6:00 PM, built for working families.</p></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">Are meals included? <span class="faq-icon">＋</span></button>
-      <div class="faq-a"><p>Yes! Nutritious breakfast, lunch, and snack are served fresh every day and included in tuition. The lunchbox stays home.</p></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">Can I check in on my child during the day? <span class="faq-icon">＋</span></button>
-      <div class="faq-a"><p>Absolutely. Our secure WatchMeGrow parent cameras give you a clear live view of your child&rsquo;s classroom during your weekly viewing time. Diaper changing areas are blacked out for privacy.</p></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">How do I enroll my child? <span class="faq-icon">＋</span></button>
-      <div class="faq-a"><p>It&rsquo;s three simple steps: complete the enrollment form, submit health and required documents, and pay the $50 registration fee to complete enrollment. Join the interest list to get started.</p></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">What curriculum do you use? <span class="faq-icon">＋</span></button>
-      <div class="faq-a"><p>We use the Experience Curriculum, which makes learning feel like play, plus signature enrichment programs built into tuition.</p></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">Where are you located? <span class="faq-icon">＋</span></button>
-      <div class="faq-a"><p>You'll find us at 803 E. Jefferson Street in Quincy, Florida. Call us at 850-627-4061 or email enrollment@littlelegendsloft.com with any questions.</p></div>
-    </div>
-  </div>
-</section>
 
 <hr class="rainbow-divider">
 <section class="section section-alt">
@@ -175,8 +219,13 @@
   <div style="text-align:center">
     <p style="font-size:1.05rem;color:#555;max-width:520px;margin:0 auto">Already part of the village? We'd love to hear from you on Google.</p>
   </div>
+  <div style="text-align:center;margin-top:24px">
+    <a class="btn" href="https://share.google/JLj8LMy7v3m2yRXYf" target="_blank" rel="noopener">Share Your Experience on Google</a>
+  </div>
 </section>
 
+
+<p class="faq-link-wrap"><a href="connect-with-the-loft.html#faqs">Have Questions? Explore Our FAQs</a></p>
 
 <footer class="site-footer">
   803 E. Jefferson Street, Quincy, FL 32351 &nbsp;•&nbsp;
@@ -194,11 +243,26 @@
 </footer>
 
 <script>
-document.querySelectorAll('.faq-q').forEach(function(btn) {
-  btn.addEventListener('click', function() {
-    btn.closest('.faq-item').classList.toggle('open');
+document.querySelectorAll('[data-disclosure-group]').forEach(function(group) {
+  var buttons = group.querySelectorAll('[data-disclosure-btn]');
+  buttons.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      var wasOpen = btn.classList.contains('is-open');
+      buttons.forEach(function(b) {
+        b.classList.remove('is-open');
+        b.setAttribute('aria-expanded', 'false');
+        document.getElementById(b.getAttribute('aria-controls')).classList.remove('is-open');
+      });
+      if (!wasOpen) {
+        btn.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+        panel.classList.add('is-open');
+      }
+    });
   });
 });
 </script>
+<noscript><style>.disclosure-panel{max-height:none!important;opacity:1!important;visibility:visible!important}.learn-more{display:none}</style></noscript>
 </body>
 </html>
