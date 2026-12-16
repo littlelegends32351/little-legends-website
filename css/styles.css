@@ -4117,3 +4117,38 @@ body.connect-page .connect-hero .hero-art img{object-position:50% 36%}
   .home-beginning-section{padding-bottom:24px}
   .feature-cards{width:calc(100% - 32px);gap:24px;margin-top:24px}
 }
+
+/* Parent Hub and Connect hero photos: true edge-to-edge full bleed,
+   viewport width, breaking out of the padded hero like Legend Shop.
+   No side gaps, no rounded corners, no curve overlay over the photo.
+   Object-fit cover crops only, never distorts. */
+.hero.parent-hero,
+body.connect-page .hero.connect-hero{padding-bottom:0}
+.hero.parent-hero::after,
+body.connect-page .hero.connect-hero::after{display:none}
+.parent-hero .hero-art,
+body.connect-page .connect-hero .hero-art{
+  width:100vw;max-width:100vw;
+  margin:22px calc(50% - 50vw) 0;
+  position:relative;z-index:1}
+.parent-hero .hero-art img,
+body.connect-page .connect-hero .hero-art img{
+  display:block;flex:0 0 100vw;width:100vw;max-width:100vw;height:auto;
+  aspect-ratio:21/9;max-height:520px;
+  object-fit:cover;object-position:50% 30%;
+  border-radius:0;box-shadow:none;transform:none!important}
+body.connect-page .connect-hero .hero-art img{aspect-ratio:2/1;max-height:640px;object-position:50% 9%}
+@media(max-width:1024px){
+  .parent-hero .hero-art img,
+  body.connect-page .connect-hero .hero-art img{
+    aspect-ratio:16/9;max-height:420px}
+  body.connect-page .connect-hero .hero-art img{aspect-ratio:16/10;max-height:460px;object-position:50% 7%}
+}
+@media(max-width:640px){
+  .parent-hero .hero-art,
+  body.connect-page .connect-hero .hero-art{margin-top:16px}
+  .parent-hero .hero-art img,
+  body.connect-page .connect-hero .hero-art img{
+    aspect-ratio:4/3;max-height:340px;border-radius:0}
+  body.connect-page .connect-hero .hero-art img{aspect-ratio:5/4;max-height:340px;object-position:50% 50%}
+}
