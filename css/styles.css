@@ -2894,3 +2894,163 @@ body .parent-panel>.btn{margin-top:10px}
 .scholar-orb-subtitle{position:relative;z-index:3;align-self:start;display:block;max-width:18ch;margin-top:-4px;color:#6D28D9;font-size:clamp(.82rem,2.5vw,.98rem);font-weight:900;line-height:1.2;text-align:center}
 .scholar-example{max-width:720px;margin:16px auto 0!important;padding:14px 18px;border-radius:18px;background:linear-gradient(145deg,#fff,#FFF7E6);border:3px solid #FFD23F;box-shadow:0 6px 0 #D9A400,0 14px 24px rgba(26,43,87,.14);font-weight:700}
 @media(max-width:640px){.home-interest-strip{margin:20px 16px 2px;padding:20px 16px}.scholar-orb-subtitle{font-size:.78rem}}
+/* Heart village partnership: Iris cards always 3D and pop. */
+.village-partnership-section{padding-top:6px}
+.village-card{position:relative;overflow:hidden;max-width:980px;margin:0 auto;box-sizing:border-box;padding:42px 44px 44px;border-radius:32px;border:3px solid rgba(255,255,255,.95);text-align:center;background:radial-gradient(circle at 8% -12%,rgba(255,201,60,.42),transparent 40%),radial-gradient(circle at 94% 0%,rgba(43,159,227,.28),transparent 42%),linear-gradient(155deg,#FFFFFF 0%,#F2FFF4 52%,#E4F7E9 100%);box-shadow:inset 0 3px 0 #fff,inset 0 -12px 20px rgba(31,122,63,.12),0 11px 0 #1F7A3F,0 32px 52px rgba(26,43,87,.28);transition:transform .35s cubic-bezier(.2,.9,.3,1.4),box-shadow .35s ease}
+.village-card::before{content:"";position:absolute;inset:0 0 auto;height:14px;background:linear-gradient(90deg,#1FA84F,#7BC950,#FFC93C,#FF8C42);box-shadow:inset 0 2px 0 rgba(255,255,255,.65),0 3px 8px rgba(26,43,87,.18)}
+.village-card::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.55),rgba(255,255,255,0) 34%)}
+.village-card:hover{transform:translateY(-9px) rotate(-.35deg);box-shadow:inset 0 3px 0 #fff,inset 0 -12px 20px rgba(31,122,63,.12),0 15px 0 #1F7A3F,0 44px 64px rgba(26,43,87,.34)}
+.village-card>*{position:relative;z-index:1}
+.village-icon{display:grid;place-items:center;width:70px;height:70px;margin:0 auto 18px;border-radius:50%;color:#fff;background:linear-gradient(145deg,#1FA84F,#FFC93C);border:3px solid rgba(255,255,255,.95);box-shadow:inset 0 4px 6px rgba(255,255,255,.55),inset 0 -8px 12px rgba(26,43,87,.28),0 7px 0 #1F7A3F,0 16px 24px rgba(26,43,87,.30);animation:mvIconFloat 4.5s ease-in-out infinite}
+.village-icon svg{width:35px;height:35px;filter:drop-shadow(0 2px 2px rgba(26,43,87,.35))}
+.village-eyebrow{margin:0 0 6px;color:#1F7A3F;font-size:.92rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
+.village-card h3{margin:0 0 16px;color:var(--navy);font-size:2rem;font-weight:900;line-height:1.15}
+.village-card>p:not(.village-eyebrow){max-width:800px;margin:0 auto;color:#3a3a4a;font-size:1.13rem;line-height:1.8}
+.village-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:26px 0 0;padding:0;list-style:none}
+.village-chips li{padding:10px 18px;border-radius:999px;border:2px solid rgba(255,255,255,.95);color:#fff;font-weight:900;font-size:.95rem;box-shadow:inset 0 3px 5px rgba(255,255,255,.5),inset 0 -6px 9px rgba(26,43,87,.25),0 5px 0 rgba(26,43,87,.35),0 12px 18px rgba(26,43,87,.22);transition:transform .25s ease}
+.village-chips li:nth-child(1){background:linear-gradient(145deg,#2B9FE3,#1D6FD1)}
+.village-chips li:nth-child(2){background:linear-gradient(145deg,#F0449E,#C22472)}
+.village-chips li:nth-child(3){background:linear-gradient(145deg,#FF8C42,#E85D04)}
+.village-chips li:hover{transform:translateY(-4px) scale(1.04)}
+.village-closing{max-width:820px;margin:30px auto 0;padding:24px 28px;border-radius:24px;border:3px solid rgba(255,201,60,.9);background:linear-gradient(145deg,#16265C,#243B8F 58%,#5B3FA8);box-shadow:inset 0 3px 0 rgba(255,255,255,.35),inset 0 -10px 16px rgba(0,0,0,.25),0 8px 0 #D9A400,0 22px 34px rgba(26,43,87,.32)}
+.village-closing-main{margin:0;color:#fff;font-size:1.45rem;font-weight:900;line-height:1.35}
+.village-closing-main strong{color:#FFC93C;letter-spacing:.03em}
+.village-closing-sub{margin:10px 0 0;color:#FFE9A8;font-size:1.12rem;font-weight:800;line-height:1.5}
+@media(max-width:700px){.village-partnership-section{padding-top:0}.village-card{padding:34px 24px 36px;border-radius:26px}.village-icon{width:60px;height:60px}.village-icon svg{width:30px;height:30px}.village-card h3{font-size:1.7rem}.village-card>p:not(.village-eyebrow){font-size:1.05rem;line-height:1.72}.village-chips{gap:9px}.village-chips li{padding:8px 14px;font-size:.88rem}.village-closing{padding:20px 18px;border-radius:20px}.village-closing-main{font-size:1.25rem}.village-closing-sub{font-size:1.02rem}}
+@media(prefers-reduced-motion:reduce){.village-card,.village-icon,.village-chips li{animation:none;transition:none}.village-card:hover,.village-chips li:hover{transform:none}}
+
+/* Icon orb optical centering: glyphs stay centered in every orb. */
+:where(
+  .feature-card .icon,.card-emoji-icon,.site-card-icon,.site-panel-icon,
+  .promise-icon,.occasional-icon,.age-orb,.scholar-orb,
+  .mission-vision-flow .mv-icon,.village-icon,.iris-bio-icon,.mascot-badge,
+  .join-step-icon,.join-role-icon,.refer-icon,.faq-icon,
+  .step .num,.step-num
+){
+  display:grid!important;
+  place-items:center!important;
+  align-content:center;
+  justify-content:center;
+  box-sizing:border-box;
+  padding:0!important;
+  text-align:center;
+  line-height:1!important;
+}
+:where(
+  .feature-card .icon,.card-emoji-icon,.site-card-icon,.site-panel-icon,
+  .promise-icon,.occasional-icon,.age-orb,.scholar-orb,
+  .mission-vision-flow .mv-icon,.village-icon,.iris-bio-icon,.mascot-badge,
+  .join-step-icon,.join-role-icon,.refer-icon,.faq-icon,
+  .step .num,.step-num
+)>:where(svg,img,span){
+  display:block;
+  align-self:center;
+  justify-self:center;
+  margin:auto;
+  flex:none;
+  line-height:1!important;
+}
+/* Emoji/text glyphs must not inherit the page's 1.6 line-height: that
+   centered the tall line box while leaving the visible glyph low. */
+.feature-card .icon,.card-emoji-icon,.site-card-icon,.site-panel-icon{
+  font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;
+  line-height:1!important;
+  padding-bottom:.04em!important;
+}
+.site-card-icon,.site-panel-icon{font-size:2rem}
+.site-card-icon>span,.site-panel-icon>span{transform:translateY(-.02em)}
+.age-orb,.step .num,.step-num,.faq-icon{padding-bottom:.04em!important}
+.learn-more-chevron{display:inline-grid;place-items:center;line-height:1}
+.social-links a{display:inline-grid!important;place-items:center;line-height:0!important;vertical-align:middle}
+.social-links svg{display:block;margin:auto}
+/* Step Inside photo cards: exact orb/glyph center at every breakpoint. */
+.site-card-icon:has(>svg),.site-panel-icon:has(>svg){padding-bottom:0!important}
+.card-photo-card>.site-card-icon{
+  width:54px;height:54px;padding:0!important;
+  display:grid!important;place-items:center!important;
+  line-height:1!important;transform-origin:50% 50%;
+}
+.card-photo-card>.site-card-icon>svg{
+  display:block;width:28px;height:28px;margin:auto;
+  align-self:center;justify-self:center;transform:none;
+  filter:drop-shadow(0 1px 1px rgba(26,43,87,.30));
+}
+/* Photo-card orbs: fully visible above the photo, never clipped by it. */
+.card-photo-card{padding:78px 18px 28px!important}
+.card-photo-card>.site-card-icon{
+  position:absolute!important;top:16px;left:18px;z-index:20!important;
+  margin:0!important;
+}
+.card-photo-card>img{position:relative;z-index:1;margin-top:0!important}
+@media(max-width:700px){
+  .card-photo-card{padding:74px 16px 26px!important}
+  .card-photo-card>.site-card-icon{top:14px;left:16px}
+}
+
+/* Contrast audit: small notes, captions, and fine print stay readable on light cards. */
+::selection{background:#1A2B57;color:#fff}
+.waitlist-cta-panel .form-note{color:#1A2B57!important;opacity:1!important;font-size:1rem!important;font-weight:700!important;line-height:1.55!important;text-shadow:none!important}
+.native-form .form-note{opacity:1;font-size:.95rem;font-weight:650;line-height:1.55}
+.trust-line{color:#1A2B57!important;opacity:1!important;font-size:.98rem!important;font-weight:700!important;line-height:1.5!important}
+.consent{color:#1A2B57;font-size:.95rem;font-weight:650;line-height:1.5}
+.whats-included-note{color:#1A2B57;font-weight:650}
+.testimonial-card .t-role{color:#46536B;font-size:.95rem;font-weight:700}
+.age-tile-range{color:#344054}
+.scholar-orb-subtitle{font-size:clamp(.88rem,2.5vw,.98rem)}
+@media(max-width:640px){.scholar-orb-subtitle{font-size:.85rem}.site-footer .footer-credit-services{font-size:.95rem}}
+.village-eyebrow{color:#176B35}
+.legend-scholar-kicker{color:#A81E63}
+.legend-scholar-card .legend-scholar-program-type{color:#754D00}
+.card p,.faq-a p,.age-panel p,.scholar-panel p:last-child,.occasional-panel p,.legend-scholar-copy{color:#3F4652}
+.section-title .accent-pink{color:#C22472}
+.section-title .accent-blue{color:#0F6FAE}
+.shop-policy-panel summary{background:linear-gradient(145deg,#C22472,#6D28D9)}
+
+/* Heart Meet Kash & Pixie restored: one together photo, two text blocks.
+   Lifted 3D polish only; no separate giant character cards. */
+.mascot-combined{
+  --mc-a:#FFC93C;--mc-b:#F0449E;--mc-ledge:#B91C6B;--mc-glow:rgba(240,68,158,.24);
+  position:relative;isolation:isolate;max-width:980px;margin:0 auto;padding:38px 42px 42px;text-align:center;
+  border:6px solid transparent;border-radius:42px;
+  background:radial-gradient(circle at 8% 0%,rgba(255,201,60,.32),transparent 36%) padding-box,radial-gradient(circle at 94% 4%,rgba(240,68,158,.26),transparent 38%) padding-box,linear-gradient(165deg,#fff 0%,#FFF9F0 52%,#F3F8FF 100%) padding-box,linear-gradient(135deg,#FFC93C,#FF8C42 34%,#F0449E 68%,#9B5DE5) border-box;
+  box-shadow:inset 0 4px 0 #fff,inset 0 -14px 24px rgba(26,43,87,.10),0 13px 0 #B91C6B,0 38px 64px rgba(26,43,87,.30);
+  transition:transform .38s cubic-bezier(.2,.9,.3,1.35),box-shadow .38s ease;
+}
+.mascot-combined::before{content:"";position:absolute;z-index:-1;inset:12px;border:2px solid rgba(255,255,255,.9);border-radius:32px;box-shadow:inset 0 2px 0 rgba(255,255,255,.95),inset 0 -10px 20px var(--mc-glow);pointer-events:none}
+.mascot-combined::after{content:"";position:absolute;z-index:2;inset:0;border-radius:inherit;background:linear-gradient(115deg,rgba(255,255,255,.5),rgba(255,255,255,.08) 28%,transparent 46%);pointer-events:none}
+.mascot-combined:hover{transform:translateY(-8px);box-shadow:inset 0 4px 0 #fff,inset 0 -14px 24px rgba(26,43,87,.10),0 18px 0 #B91C6B,0 50px 78px rgba(26,43,87,.38)}
+.mascot-combined-photo{position:relative;z-index:1;width:min(680px,100%);margin:8px auto 34px;padding:11px;border-radius:36px;background:linear-gradient(145deg,#FFC93C,#FF8C42 38%,#F0449E 72%,#9B5DE5);box-shadow:inset 0 4px 7px rgba(255,255,255,.72),inset 0 -9px 14px rgba(26,43,87,.30),0 10px 0 #B91C6B,0 28px 42px rgba(26,43,87,.34);animation:mascotFrameFloat 5s ease-in-out infinite}
+.mascot-combined-photo img{display:block;width:100%;height:auto;max-width:100%;border:4px solid rgba(255,255,255,.96);border-radius:27px;background:#fff}
+.mascot-combined .mascot-badge{--mc-a:#FFC93C;--mc-b:#FF8C42;--mc-ledge:#C2410C;top:-24px}
+.mascot-combined .mascot-badge-star{left:-22px;right:auto}
+.mascot-combined .mascot-badge-heart{--mc-a:#F0449E;--mc-b:#9B5DE5;--mc-ledge:#B91C6B;right:-22px;animation-delay:-2.3s}
+.mascot-name-plates{position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;gap:16px 22px;margin:0 auto 28px}
+.mascot-name-plates .mascot-name-plate{margin:0;padding:13px 30px 15px;font-size:clamp(1.55rem,3.4vw,2rem)}
+.mascot-plate-kash{--mc-b:#FF8C42;--mc-ledge:#C2410C}
+.mascot-plate-pixie{--mc-b:#F0449E;--mc-ledge:#B91C6B}
+.mascot-text-blocks{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.mascot-text-block{--mc-a:#FFC93C;--mc-b:#FF8C42;--mc-ledge:#C2410C;display:flex;flex-direction:column;align-items:center;padding:24px 24px 26px;border:3px solid rgba(255,255,255,.96);border-radius:28px;background:linear-gradient(160deg,rgba(255,201,60,.16),rgba(255,140,66,.10));box-shadow:inset 0 3px 0 #fff,inset 0 -9px 16px rgba(194,65,12,.10),0 7px 0 rgba(194,65,12,.48),0 18px 30px rgba(26,43,87,.18);transition:transform .3s cubic-bezier(.2,.9,.3,1.35),box-shadow .3s ease}
+.mascot-text-pixie{--mc-a:#F0449E;--mc-b:#9B5DE5;--mc-ledge:#B91C6B;background:linear-gradient(160deg,rgba(240,68,158,.13),rgba(155,93,229,.13));box-shadow:inset 0 3px 0 #fff,inset 0 -9px 16px rgba(185,28,107,.10),0 7px 0 rgba(185,28,107,.48),0 18px 30px rgba(26,43,87,.18)}
+.mascot-text-block:hover{transform:translateY(-6px) rotate(-.35deg)}
+.mascot-text-pixie:hover{transform:translateY(-6px) rotate(.35deg)}
+.mascot-text-block p{margin:0 auto 22px;color:#34344a;font-size:1.05rem;line-height:1.76}
+.mascot-text-block .mascot-chips{margin-top:auto}
+.mascot-combined>.mascot-tribute{position:relative;z-index:1;max-width:760px;margin:30px auto 0;padding:18px 22px;border:2px solid rgba(255,255,255,.95);border-radius:22px;background:linear-gradient(160deg,rgba(240,68,158,.12),rgba(155,93,229,.14));box-shadow:inset 0 2px 0 rgba(255,255,255,.95),inset 0 -8px 14px rgba(185,28,107,.10),0 6px 0 rgba(185,28,107,.45),0 16px 26px rgba(26,43,87,.20);color:#4a3a55;font-size:.94rem;font-style:italic;line-height:1.72}
+@media(max-width:700px){
+  .mascot-combined{padding:30px 20px 36px;border-width:5px;border-radius:34px;box-shadow:inset 0 4px 0 #fff,inset 0 -12px 20px rgba(26,43,87,.10),0 10px 0 #B91C6B,0 30px 48px rgba(26,43,87,.30)}
+  .mascot-combined::before{inset:9px;border-radius:26px}
+  .mascot-combined-photo{margin-bottom:30px;padding:9px;border-radius:30px}
+  .mascot-combined-photo img{border-width:3px;border-radius:22px}
+  .mascot-combined .mascot-badge{top:-20px;width:56px;height:56px;border-width:3px}
+  .mascot-combined .mascot-badge-star{left:-8px}
+  .mascot-combined .mascot-badge-heart{right:-8px}
+  .mascot-name-plates{gap:14px;margin-bottom:24px}
+  .mascot-name-plates .mascot-name-plate{padding:11px 24px 13px;font-size:clamp(1.4rem,7vw,1.75rem)}
+  .mascot-text-blocks{grid-template-columns:1fr;gap:22px}
+  .mascot-text-block{padding:22px 20px 24px}
+  .mascot-text-block p{font-size:1.01rem;line-height:1.7}
+}
+@media(prefers-reduced-motion:reduce){
+  .mascot-combined,.mascot-combined-photo,.mascot-text-block{animation:none;transition:none}
+  .mascot-combined:hover,.mascot-text-block:hover,.mascot-text-pixie:hover{transform:none}
+}
