@@ -16,8 +16,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/styles.css">
-</head>
+<link rel="stylesheet" href="../css/styles.css?v=nav5">
+<meta name="robots" content="noindex,nofollow,noarchive"></head>
 <body>
 
 <header class="site-header">
@@ -30,6 +30,7 @@
     <a href="why-choose-us.html">Why Choose Us</a>
     <a href="join-our-legend-family.html" class="active">Join Our Legend Family</a>
     <a href="parent-hub.html">Parent Hub</a>
+    <a href="legend-shop.html">Legend Shop</a>
     <a href="connect-with-the-loft.html">Connect With The Loft</a>
   </nav>
 </header>
@@ -60,6 +61,9 @@
   </div>
   <p style="text-align:center;max-width:640px;margin:24px auto 0;font-style:italic;color:#555">Important: Submitting a form does not guarantee enrollment. Join the interest list today — our team will contact you first when enrollment opens.</p>
   <p style="text-align:center;max-width:640px;margin:16px auto 0;font-size:1.05rem">Questions about enrollment? Email us at <a href="mailto:enrollment@littlelegendsloft.com" style="color:var(--pink-dark);font-weight:700">enrollment@littlelegendsloft.com</a></p>
+  <div style="text-align:center;margin-top:24px">
+    <a class="btn" href="#" onclick="event.preventDefault();alert('Staging preview. Form submissions are disabled.');return false;" data-staging-form-link="disabled" target="_blank" rel="noopener">Join the Interest List</a>
+  </div>
 </section>
 
 <div class="quote-banner">
@@ -97,14 +101,14 @@
   </div>
   <p style="text-align:center;max-width:640px;margin:24px auto 0;font-style:italic;color:#555">Note: Applications are reviewed carefully. Submission does not guarantee employment. Qualified applicants will be contacted by our leadership team.</p>
   <div style="text-align:center">
-    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfEeECOso2xLIdRBXrT4ecdueRKcd7nDfP3QW9VJtN2F06xbg/viewform" target="_blank" rel="noopener">Join the Interest List</a>
+    <a class="btn" href="#" onclick="event.preventDefault();alert('Staging preview. Form submissions are disabled.');return false;" data-staging-form-link="disabled" target="_blank" rel="noopener">Become a Legend Mentor</a>
   </div>
 </section>
 
 <div class="refer-promo">
   <h2>Refer a Legend</h2>
   <p>Know a family looking for childcare? Send them our way. When they enroll and complete their first month, you earn $50. Enrolled families get a $50 tuition credit. Grandparents, friends, and neighbors get a $50 gift card. There's no limit to how many families you can refer. Just our way of saying thank you for helping our village grow.</p>
-  <form id="refer-form" style="max-width:520px;margin:24px auto 0;text-align:left">
+  <form data-staging-disabled="true" onsubmit="event.preventDefault();alert('Staging preview. Form submissions are disabled.');return false;" id="refer-form" style="max-width:520px;margin:24px auto 0;text-align:left">
     <label for="ref-your-name" style="display:block;font-weight:700;margin-bottom:4px">Your Name</label>
     <input type="text" id="ref-your-name" name="referrer-name" required style="width:100%;padding:10px;border-radius:10px;border:2px solid #fff;margin-bottom:12px">
     <label for="ref-your-phone" style="display:block;font-weight:700;margin-bottom:4px">Your Phone</label>
