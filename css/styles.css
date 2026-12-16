@@ -4072,3 +4072,48 @@ body.connect-page .connect-hero .hero-art img{
   .home-beginning-village>p{line-height:1.58}
   .home-beginning-village>.big-close{font-size:1.32rem}
 }
+
+/* Parent Hub and Connect hero photos: full width across the hero content,
+   not a narrow centered image. Object-fit cover crops, never distorts. */
+.parent-hero .hero-art,
+body.connect-page .connect-hero .hero-art{
+  width:100%;max-width:none;margin:18px 0 0}
+.parent-hero .hero-art img,
+body.connect-page .connect-hero .hero-art img{
+  display:block;width:100%;max-width:none;height:auto;
+  aspect-ratio:12/5;max-height:500px;
+  object-fit:cover;object-position:50% 30%;
+  border-radius:34px}
+body.connect-page .connect-hero .hero-art img{object-position:50% 36%}
+@media(max-width:1024px){
+  .parent-hero .hero-art,
+  body.connect-page .connect-hero .hero-art{width:100%}
+  .parent-hero .hero-art img,
+  body.connect-page .connect-hero .hero-art img{
+    aspect-ratio:16/9;max-height:400px}
+}
+@media(max-width:640px){
+  .parent-hero .hero-art,
+  body.connect-page .connect-hero .hero-art{width:100%;margin-top:14px}
+  .parent-hero .hero-art img,
+  body.connect-page .connect-hero .hero-art img{
+    aspect-ratio:4/3;max-height:320px;border-radius:26px}
+}
+
+/* Homepage feature cards below merged beginning/village card: clear,
+   centered spacing with no negative-margin overlap at any width. */
+.home-beginning-section{padding-bottom:30px}
+.feature-cards{
+  width:min(1120px,calc(100% - 48px));max-width:1120px;
+  margin:30px auto 0;padding:0 0 22px;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:28px;align-items:start;justify-content:center}
+.feature-card{min-width:0;width:100%;margin:0}
+@media(max-width:900px){
+  .feature-cards{width:min(560px,calc(100% - 32px));
+    grid-template-columns:minmax(0,1fr);gap:26px;margin-top:28px}
+}
+@media(max-width:640px){
+  .home-beginning-section{padding-bottom:24px}
+  .feature-cards{width:calc(100% - 32px);gap:24px;margin-top:24px}
+}
