@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/styles.css?v=motion-align1">
+<link rel="stylesheet" href="../css/styles.css?v=mv-cards1">
 <style>
 .hero-rich-sub {
   position: relative;
@@ -44,22 +44,6 @@
   font-weight: 900;
 }
 
-.mission-vision-flow {
-  max-width: 900px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: clamp(28px, 5vw, 56px);
-}
-.mission-vision-flow .mv-block { position: relative; padding-top: 22px; }
-.mission-vision-flow .mv-block::before {
-  content: ""; position: absolute; top: 0; left: 0; width: 72px; height: 6px; border-radius: 999px;
-}
-.mission-vision-flow .mv-mission::before { background: linear-gradient(90deg, #F0449E, #FF8C42); }
-.mission-vision-flow .mv-vision::before { background: linear-gradient(90deg, #2B9FE3, #9B5DE5); }
-.mission-vision-flow h3 { font-size: 1.7rem; color: var(--navy); margin: 0 0 12px; font-weight: 900; }
-.mission-vision-flow p { font-size: 1.12rem; line-height: 1.8; color: #3a3a4a; margin: 0; }
-@media (max-width: 700px) { .mission-vision-flow { grid-template-columns: 1fr; gap: 34px; } }
 </style>
 </head>
 <body>
@@ -104,10 +88,12 @@
 <section class="section" aria-label="Our mission and vision">
   <div class="mission-vision-flow">
     <div class="mv-block mv-mission">
+      <span class="mv-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.7C6.4 16.9 3 13.6 3 9.9 3 7.2 5 5 7.6 5c1.7 0 3.3.9 4.4 2.4C13.1 5.9 14.7 5 16.4 5 19 5 21 7.2 21 9.9c0 3.7-3.4 7-9 10.8z"/></svg></span>
       <h3>Our Mission</h3>
       <p>To provide safe, loving, and enrichment-focused care that lays the foundation for lifelong success. We are committed to guiding, encouraging, and celebrating every child so they grow with confidence, curiosity, and kindness.</p>
     </div>
     <div class="mv-block mv-vision">
+      <span class="mv-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.4" fill="#fff" stroke="none"/></svg></span>
       <h3>Our Vision</h3>
       <p>To be a trusted family-owned learning center in Quincy, a place where every child feels valued, every parent feels supported, and our community grows stronger through the Legends we help raise.</p>
     </div>
