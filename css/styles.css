@@ -4170,3 +4170,15 @@ body .feature-card{transform:none}
 body .feature-card:hover{transform:translateY(-4px)}
 @media(max-width:900px){body .feature-cards{grid-template-columns:minmax(0,1fr);margin-top:32px}}
 @media(max-width:640px){body .home-beginning-section{padding-bottom:26px}body .feature-cards{margin-top:28px}}
+
+/* Meet Iris photo crispness: no rotation, transform, reveal, or hover motion
+   on the bio card/photo wrap, which can soften the photo on phones.
+   Crop, frame, shadows, and complexion unchanged; no filter applied. */
+.iris-bio-card,.iris-bio-card:hover,.iris-bio-card:active,
+.iris-bio-card.reveal,.iris-bio-card.reveal.is-visible,
+.iris-bio-photo-wrap,.iris-bio-photo-wrap:hover,
+.iris-bio-photo,.iris-bio-photo:hover{
+  transform:none!important;rotate:none!important;translate:none!important;
+  scale:none!important;filter:none!important;opacity:1!important;
+  animation:none!important;transition:none!important;will-change:auto!important}
+.iris-bio-photo{image-rendering:auto;backface-visibility:visible}
